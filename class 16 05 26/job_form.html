@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Application</title>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <h1>Job application Form</h1>
+        </nav>
+    </header>
+    <hr>
+    <main>
+        <section>
+            <form>
+                <fieldset>
+                    <legend>
+                        --personal Information--
+                    </legend>
+                    <label for="name">Name : </label>
+                    <input type="text" id="name" placeholder="Enter Your name" required>
+                    <br><br>
+                    <label for="mobile">Mobile no : </label>
+                    <input type="tel" id="mobile" placeholder="+91XXXXXXXXXX" required>
+                    <br><br>
+                    <label for="emaill">Email Id : </label>
+                    <input type="email" id="emaill" placeholder="Enter Your email" required>
+                    <br><br>
+                    <label>
+                        DOB. :
+                        <input type="date" placeholder="XXXX" required>
+                    </label>
+                    <br>
+                    <h4>Gender Information:</h4>
+                    <label>
+                        Male :
+                        <input type="radio" name="Gender">
+                    </label>
+                    <br>
+                    <label>
+                        Female :
+                        <input type="radio" name="Gender">
+                    </label>
+                    <br>
+                    <label>
+                        Others :
+                        <input type="radio" name="Gender">
+                    </label>
+                    <br>
+                </fieldset>
+                <br>
+                <br>
+
+                <fieldset>
+                    <legend>--work and educational Information--</legend>
+                    <label>
+                        Highest Qualification :
+                        <select required>
+                            <option disabled selected>Select Qualification</option>
+                            <option>Matriculation</option>
+                            <option>Intermediate</option>
+                            <option>Diploma</option>
+                            <option>Under Graduate</option>
+                            <option>Post Graduate</option>
+                            <option>PHD</option>
+                        </select>
+
+                    </label>
+                    <br>
+                    <br>
+                    <label>
+                        Marks obtained :
+                        <input type="number" required placeholder="out of 100">
+
+                    </label>
+                    <br><br>
+                    <label>
+                        Work Experience :
+                        <select required>
+                            <option disabled selected>Select Years</option>
+                            <option>Fresher</option>
+                            <option>1+ years</option>
+                            <option>2+ years</option>
+                            <option>3+ years</option>
+                            <option>4+ years</option>
+                            <option>5+ years</option>
+                        </select>
+                    </label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>--Skills--</legend>
+                    <input type="checkbox" id="mern">
+                    <label for="mern">MERN</label>
+                    <br>
+                    <input type="checkbox" id="Spring">
+                    <label for="Spring">SPRING</label>
+                    <br>
+
+                    <input type="checkbox" id="Flask">
+                    <label for="Flask">FLASK</label>
+                    <br>
+
+                    <input type="checkbox" id="Django">
+                    <label for="Django">DJANGO</label>
+                    <br>
+                </fieldset>
+                <fieldset>
+                    <legend>--Additional Information--</legend>
+                    <label>
+                        Address :
+                        <input type="text" placeholder="CITY" required>
+                    </label>
+                    <br><br>
+                    <label>
+                        Prefferd Location :
+                        <select required>
+                            <option disabled selected>Select City</option>
+                            <option>Hyderabad</option>
+                            <option>Pune</option>
+                            <option>Bangalore</option>
+                            <option>Ahmedabad</option>
+                            <option>New Delhi</option>
+                            <option>Mumbai</option>
+                        </select>
+                    </label>
+                    <br><br>
+                    <label>
+                        Upload Resume :
+                        <input type="file" required maxlength="10Mb" accept=".pdf,.docs">
+                    </label>
+                </fieldset>
+                <button type="submit"> SUBMIT</button>
+                <button type="reset"> RESET</button>
+            </form>
+            <br>
+
+        </section>
+
+    </main>
+    <hr>
+    <footer>
+        <h3>Your application has been submited and is under evaluation. We will revert back to you when we are done with
+            the selction process for future processes</h3>
+    </footer>
+</body>
+
+</html>

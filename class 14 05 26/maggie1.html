@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* General Page Settings */
+        body {
+            font-family: 'Verdana', 'Geneva', 'Tahoma', sans-serif;
+            background-color: #ebe15e; /* Your original yellow color */
+            color: #2c3e50;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        /* Container Layout */
+        main {
+            max-width: 800px;
+            margin: 20px auto;
+            background-color: #ffffff;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Header & Navigation */
+        header {
+            background-color: #1a252f;
+            color: #ffffff;
+            padding: 15px 0;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 24px;
+            letter-spacing: 1px;
+        }
+
+        /* Section Typography */
+        section {
+            margin-bottom: 30px;
+        }
+
+        h1, h2 {
+            font-family: 'Gill Sans', 'Gill Sans MT', 'Calibri', 'Trebuchet MS', sans-serif;
+            color: #1a252f;
+        }
+
+        h1 {
+            font-size: 28px;
+            border-bottom: 2px solid #ebe15e;
+            padding-bottom: 5px;
+            display: inline-block;
+        }
+
+        h2 {
+            font-size: 22px;
+            margin-top: 0;
+        }
+
+        h5 {
+            font-size: 14px;
+            color: #7f8c8d;
+            margin: 15px 0 5px 0;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        /* Lists Styling */
+        ol, ul {
+            padding-left: 25px;
+        }
+
+        li {
+            margin-bottom: 8px;
+            font-size: 15px;
+        }
+
+        /* Nested List Overrides */
+        ul li ol, ol li ul {
+            margin-top: 8px;
+            margin-bottom: 15px;
+        }
+
+        /* Horizontal Divider */
+        hr {
+            border: 0;
+            height: 1px;
+            background: #e0e0e0;
+            margin: 30px 0;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #1a252f;
+            color: #ffffff;
+            text-align: center;
+            padding: 10px 0;
+            margin-top: 40px;
+        }
+
+        footer h2 {
+            color: #ffffff;
+            font-size: 16px;
+            margin: 0;
+        }
+    </style>
+</head>
+
+<body>
+    <!--header -->
+    <header>
+        <nav>
+            <h1>This is my page</h1>
+        </nav>
+    </header>
+    
+    <main>
+        <!--heading section-->
+        <section>
+            <h1>How to make maggie</h1>
+        </section>
+
+        <!--process to make maggie-->
+        <section>
+            <ol type="A">
+                <li>Buy maggie</li>
+                <li>Pour some water in a pan and boil it</li>
+                <li>Put maggie in boiling water</li>
+                <li>Stir continuously</li>
+                <li>Serve hot 🥵🥵🌶️</li>
+            </ol>
+        </section>
+
+        <hr>
+
+        <!--restaurant menu-->
+        <section>
+            <h2>Restaurant menu</h2>
+            <ul>
+                <!--veg items-->
+                <li>Veg Items
+                    <ol>
+                        <li>Paneer butter masala</li>
+                        <li>Pizza</li>
+                        <li>Naan</li>
+                    </ol>
+                </li>
+                <!--non veg items-->
+                <li>Non Veg Items
+                    <ol>
+                        <li>Chicken biriyani</li>
+                        <li>Chicken 65</li>
+                        <li>Mutton curry</li>
+                    </ol>
+                </li>
+            </ul>
+        </section>
+
+        <hr>
+
+        <!--how to order-->
+        <section>
+            <h2>How to order</h2>
+            <ol>
+                <li>Download zomato app</li>
+                <li>Search our Restaurant</li>
+                <li>Select items to order</li>
+                <li>Enter location of delivery</li>
+                <li>Make payment
+                    <!--payment options -->
+                    <h5>Payment options </h5>
+                    <ul>
+                        <li>UPI</li>
+                        <li>Debit card</li>
+                        <li>Credit card</li>
+                        <li>Cash on delivery</li>
+                    </ul>
+                </li>
+            </ol>
+        </section>
+    </main>
+
+    <footer>
+        <h2>my page</h2>
+    </footer>
+</body>
+
+</html>
