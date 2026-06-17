@@ -8,20 +8,25 @@
         .container {
             display: grid;
             padding: 10px;
-            grid-template-columns: auto auto auto;
+            /* height: 500px; */
+            width: 100%;
+            grid-template-columns: repeat(4, 1fr);
+            grid-template-rows: repeat(2, 100px);
+            row-gap: 10px;
+            column-gap: 20px;
             background-color: aqua;
             gap: 10px 10px;
         }
-        .container div{
+        .container div {
             border: 1px dashed black;
             background-color: rgb(214, 223, 220);
             padding: 10px;
             font-size: 30px;
-            text-align: center;
-            
+            text-align: center
         }
     </style>
 </head>
+
 <body>
     <div class="container">
         <div>1</div>
@@ -29,7 +34,8 @@
         <div>3</div>
         <div>4</div>
         <div>5</div>
-        <div>6</div>
+        <!-- <div>6</div> -->
     </div>
 </body>
+
 </html>
